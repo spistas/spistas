@@ -1,16 +1,16 @@
-## Hi there 👋
+# ¡Hola! Soy Stephanie Pistas 👋
 
-<!--
-**spistas/spistas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy analista de datos especializada en transformar información en
+insights útiles para la toma de decisiones.
 
-Here are some ideas to get you started:
+### 🛠️ Herramientas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📊 Excel avanzado
+- 📈 Power BI
+- 🗄️ SQL
+- 🔄 Power Query
+- 🧮 DAX
+
+### 🔗 Conecta conmigo
+
+[LinkedIn](https://www.linkedin.com/in/stephaniepistas/)
